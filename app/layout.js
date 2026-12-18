@@ -12,7 +12,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", weigh
 
 export const metadata = {
   metadataBase: new URL("https://harishpalanisamy.netlify.app"),
-  title: "Harish P · AI Engineer, ML Engineer & Forward Deployed Engineer",
+  title: "Harish Portfolio",
   description:
     "Harish P builds production LLM, RAG and multi-agent systems, and ships the full-stack product around them. Based in Tiruppur, open to relocate, targeting Dubai.",
   openGraph: {
