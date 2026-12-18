@@ -243,7 +243,7 @@ function Hero() {
         <div className="container hero2-inner">
           <motion.div style={{ opacity: headOpacity, y: headY, filter: headBlur }}>
             <motion.p className="hero2-eyebrow" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55 }}>
-              <span className="pulse-dot" /> Tiruppur, India · Ready for onsite · Dubai target
+              <span className="pulse-dot" /> Tiruppur, India · Ready for onsite · Open To Relocate
             </motion.p>
             <h1 className="hero2-title">
               <span className="line-mask">
@@ -258,7 +258,7 @@ function Hero() {
               </span>
             </h1>
             <motion.p className="hero2-sub" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.45 }}>
-              Full Stack AI Engineer at Venu Softwares, still hands-on.
+              A Full Stack AI Engineer with hands-on experience.
             </motion.p>
           </motion.div>
 
