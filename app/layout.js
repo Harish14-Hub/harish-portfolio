@@ -11,8 +11,8 @@ const hand = Reenie_Beanie({ subsets: ["latin"], variable: "--font-hand", weight
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", weight: ["400", "500", "700"] });
 
 export const metadata = {
-  metadataBase: new URL("https://harishp14portfolio.netlify.app"),
-  title: "Harish portfolio",
+  metadataBase: new URL("https://harishpalanisamy.netlify.app"),
+  title: "Harish P · AI Engineer, ML Engineer & Forward Deployed Engineer",
   description:
     "Harish P builds production LLM, RAG and multi-agent systems, and ships the full-stack product around them. Based in Tiruppur, open to relocate, targeting Dubai.",
   openGraph: {

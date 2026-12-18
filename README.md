@@ -125,3 +125,7 @@ Replace `public/harish.jpg` to change the portrait; replace the PDFs in `public/
 ## v19 — Many hats section smaller
 - Heading, steps, sticky notes and dashboard scaled down so the whole
   section fits one screen.
+
+## v20 — new portfolio URL
+- Site moved to harishpalanisamy.netlify.app; metadataBase and all three
+  resume PDFs updated with the new URL.
