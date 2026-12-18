@@ -1646,7 +1646,7 @@ function Contact() {
         </div>
         <div className="footer3-meta">
           <span>© 2026 Harish P</span>
-          <span>Designed &amp; coded with ♥ in Tiruppur</span>
+          {/* <span>Designed &amp; coded with ♥ in Tiruppur</span> */}
         </div>
       </div>
     </footer>
